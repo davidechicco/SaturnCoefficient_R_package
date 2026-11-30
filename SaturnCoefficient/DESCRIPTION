@@ -1,6 +1,6 @@
 Package: SaturnCoefficient
 Title: Statistical Evaluation of UMAP Dimensionality Reductions
-Version: 1.6
+Version: 1.7
 Authors@R: 
     person("Davide", "Chicco", , "davidechicco@davidechicco.it", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0001-9655-7142"))

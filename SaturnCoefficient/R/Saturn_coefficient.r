@@ -191,8 +191,8 @@ calculatesSaturnContinuityTrustworthiness <- function(original_matrix, umap_outp
 
         result <- data.frame(this_Saturn_score, this_continuity, this_trustworthiness)
         colnames(result)[1] <- "Saturn_coefficient"
-        colnames(result)[2] <- "trustworthiness"
-        colnames(result)[3] <- "continuity"
+        colnames(result)[2] <- "continuity"
+        colnames(result)[3] <- "trustworthiness"
 
         return(result)
 }
